@@ -31,6 +31,8 @@ const fr: Dictionary = {
     tagline: "Je conçois des sites et applications web à Cotonou, de la maquette Figma à la mise en ligne.",
     taglineHighlight: "sites et applications web",
     ctaPrimary: "Voir mes projets",
+    cvLabel: "Télécharger mon CV",
+    cvHref: "/cv/kenneth-dako-fr.pdf",
     ctaSecondary: "Me contacter",
     available: "Cotonou, Bénin · Freelance",
     scroll: "Défiler",
@@ -142,14 +144,6 @@ const fr: Dictionary = {
         role: "Développement full-stack",
         highlights: ["Paiement intégré", "Organisateurs vérifiés", "Avis sur les événements"],
       },
-      dashboard: {
-        title: "Dashboard",
-        category: "Application web",
-        summary: "Un tableau de bord à composer avec ses propres widgets.",
-        description: "Les widgets se déplacent et se redimensionnent. Des intégrations de services tiers et un éditeur visuel permettent de construire des workflows.",
-        role: "Développement web",
-        highlights: ["Widgets personnalisables", "Services tiers", "Éditeur visuel de workflows"],
-      },
       prics: {
         title: "PRICS / SIC@",
         category: "Plateforme institutionnelle",
@@ -184,15 +178,6 @@ const fr: Dictionary = {
           "API globales par période, dont les statistiques de classe",
           "Gestion de la photo de l’élève",
         ],
-      },
-      apiex: {
-        title: "APIEx CRM Events",
-        category: "Plateforme d’événements",
-        summary: "Une plateforme d’événements branchée sur l’écosystème d’entreprise de l’APIEx.",
-        description:
-          "Une plateforme d’événements pour l’APIEx, interopérable avec la recherche d’entreprise de monentreprise.bj. La connexion passe par Keycloak, les comptes monentreprise.bj ouvrent l’accès et l’administration est réservée par rôle.",
-        role: "Développement et intégration",
-        highlights: ["SSO Keycloak", "Administration réservée par rôle", "Interopérabilité avec monentreprise.bj"],
       },
       portfolio: {
         title: "Ce portfolio",

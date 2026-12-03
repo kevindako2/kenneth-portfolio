@@ -14,7 +14,7 @@ export const sectionIds = ["about", "stack", "work", "contact"] as const
 export type SectionId = (typeof sectionIds)[number]
 
 /** Years since starting at EPITECH in September 2024 and number of projects presented. */
-export const stats = { years: 2, projects: 9 } as const
+export const stats = { years: 2, projects: 7 } as const
 
 export type Social = { name: string; href: string; handle: string; icon?: BrandMark }
 

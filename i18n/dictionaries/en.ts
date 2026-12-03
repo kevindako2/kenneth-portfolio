@@ -29,6 +29,8 @@ const en = {
     tagline: "I build websites and applications in Cotonou, from the first Figma prototype to launch.",
     taglineHighlight: "websites and applications",
     ctaPrimary: "View my work",
+    cvLabel: "Download my CV",
+    cvHref: "/cv/kenneth-dako-en.pdf",
     ctaSecondary: "Get in touch",
     available: "Cotonou, Benin · Freelance",
     scroll: "Scroll",
@@ -142,14 +144,6 @@ const en = {
         role: "Full-stack development",
         highlights: ["Integrated payments", "Verified organisers", "Event reviews"],
       },
-      dashboard: {
-        title: "Dashboard",
-        category: "Web application",
-        summary: "A customisable workspace built from widgets.",
-        description: "Users can move and resize widgets, connect external services and build workflows in a visual editor.",
-        role: "Web development",
-        highlights: ["Customisable widgets", "Third-party integrations", "Visual workflow editor"],
-      },
       prics: {
         title: "PRICS / SIC@",
         category: "Institutional platform",
@@ -184,15 +178,6 @@ const en = {
           "Global per-period APIs, including class statistics",
           "Student photo management",
         ],
-      },
-      apiex: {
-        title: "APIEx CRM Events",
-        category: "Events platform",
-        summary: "An events platform plugged into APIEx's business ecosystem.",
-        description:
-          "An events platform for APIEx, interoperable with the company search of monentreprise.bj. Sign-in goes through Keycloak, monentreprise.bj accounts open the door and administration is restricted by role.",
-        role: "Development and integration",
-        highlights: ["Keycloak single sign-on", "Role-restricted administration", "Interoperability with monentreprise.bj"],
       },
       portfolio: {
         title: "This portfolio",

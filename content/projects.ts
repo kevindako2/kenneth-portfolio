@@ -1,9 +1,9 @@
 import type { StaticImageData } from "next/image"
 
 import type { Dictionary } from "@/i18n/dictionaries/en"
-import apiexShot from "@/public/work/apiex.png"
 import azanShot from "@/public/work/azan.png"
 import cppaShot from "@/public/work/cppa.png"
+import herausShot from "@/public/work/heraus.png"
 import educHome from "@/public/work/educ/01_accueil.png"
 import educGrades from "@/public/work/educ/02_notes.png"
 import educHomework from "@/public/work/educ/03_devoirs.png"
@@ -45,6 +45,7 @@ export const projects: Project[] = [
     stack: ["Next.js"],
     domain: "heraus-group.vercel.app",
     cover: "landing",
+    images: [herausShot],
     links: { live: "https://heraus-group.vercel.app/" },
   },
   {
@@ -64,13 +65,6 @@ export const projects: Project[] = [
     cover: "commerce",
     images: [azanShot],
     links: { live: "https://azan.live/" },
-  },
-  {
-    slug: "dashboard",
-    year: "—",
-    stack: ["Next.js", "NextAuth", "Docker Compose"],
-    domain: "Dashboard",
-    cover: "dashboard",
   },
   {
     slug: "prics",
@@ -99,15 +93,6 @@ export const projects: Project[] = [
     images: [educHome, educGrades, educHomework, educAbsences, educSchedule, educNotifications],
     // Not on the Play Store yet: add `links.live` once published.
     preview: true,
-  },
-  {
-    slug: "apiex",
-    year: 2026,
-    stack: ["Keycloak"],
-    domain: "events.exportbenin.bj",
-    cover: "system",
-    images: [apiexShot],
-    links: { live: "https://events.exportbenin.bj/" },
   },
   {
     slug: "portfolio",

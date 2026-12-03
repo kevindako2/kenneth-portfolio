@@ -1,7 +1,7 @@
 "use client"
 
 import { motion } from "motion/react"
-import { ArrowRight } from "lucide-react"
+import { ArrowRight, Download } from "lucide-react"
 import { Magnetic } from "@animate-ui/react/primitives/effects/magnetic"
 import {
   RotatingText,
@@ -32,6 +32,12 @@ export function HeroCtas({ copy, className }: HeroProps & { className?: string }
       </Magnetic>
       <Button asChild size="pill" variant="outline">
         <a href="#contact">{copy.ctaSecondary}</a>
+      </Button>
+      <Button asChild size="pill" variant="outline">
+        <a href={copy.cvHref} download>
+          <Download aria-hidden="true" />
+          {copy.cvLabel}
+        </a>
       </Button>
     </div>
   )
