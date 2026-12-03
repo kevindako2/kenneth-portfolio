@@ -18,9 +18,9 @@ export const stats = { years: 2, projects: 7 } as const
 
 export type Social = { name: string; href: string; handle: string; icon?: BrandMark }
 
-export const socials: Social[] = [
+export const contactLinks = (cvLink: Social): Social[] => [
   { name: "GitHub", href: "https://github.com/kevindako2", handle: "@kevindako2", icon: siGithub },
   { name: "LinkedIn", href: "https://www.linkedin.com/in/kenneth-dako-759904328", handle: "in/kenneth-dako-759904328", icon: linkedinMark },
   { name: "Tel.", href: "tel:+22946658245", handle: "+229 46 65 82 45" },
-  { name: "CV", href: "/cv/kenneth-dako.pdf", handle: "PDF · FR / EN" },
+  cvLink,
 ]

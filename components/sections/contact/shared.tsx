@@ -8,7 +8,7 @@ import {
 } from "@animate-ui/react/primitives/buttons/copy"
 
 import { BrandIcon } from "@/components/common/brand-icon"
-import { site, socials } from "@/content/site"
+import { site, contactLinks } from "@/content/site"
 import type { Dictionary } from "@/i18n/dictionaries/en"
 import { cn } from "@/lib/utils"
 
@@ -40,11 +40,14 @@ function CopyLabel({ copy }: { copy: ContactCopy }) {
 /** Social profile links with brand marks. */
 export function SocialLinks({
   className,
+  cvLink,
   variant = "pills",
 }: {
   className?: string
+  cvLink: ContactCopy["cvLink"]
   variant?: "pills" | "rows"
 }) {
+  const socials = contactLinks(cvLink)
   if (variant === "rows") {
     return (
       <ul className={cn("flex flex-col", className)}>

@@ -70,7 +70,7 @@ export function CtaContact({ copy, available }: ContactProps) {
 
         <motion.div variants={fadeUp} className="mt-6 flex flex-wrap items-center justify-center gap-3">
           <CopyEmail copy={copy} />
-          <SocialLinks />
+          <SocialLinks cvLink={copy.cvLink} />
         </motion.div>
 
         <motion.p variants={fadeUp} className="mt-8 font-mono text-xs text-muted-foreground">

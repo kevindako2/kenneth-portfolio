@@ -6,7 +6,7 @@ import { Highlight, HighlightItem } from "@animate-ui/react/primitives/effects/h
 
 import { BrandIcon } from "@/components/common/brand-icon"
 import { LiveDot } from "@/components/common/live-dot"
-import { site, socials } from "@/content/site"
+import { site, contactLinks } from "@/content/site"
 import { ease, inView } from "@/lib/motion"
 import { CopyEmail, type ContactProps } from "../shared"
 
@@ -22,7 +22,7 @@ export function CardContact({ copy, available }: ContactProps) {
 
   const rows = [
     { name: copy.emailLabel, handle: site.email, href: `mailto:${site.email}`, icon: <Mail className="size-4" /> },
-    ...socials.map((s) => ({
+    ...contactLinks(copy.cvLink).map((s) => ({
       name: s.name,
       handle: s.handle,
       href: s.href,

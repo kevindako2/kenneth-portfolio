@@ -1,3 +1,5 @@
+const cvHref = "/cv/kenneth-dako-en.pdf"
+
 const en = {
   meta: {
     title: "Kenneth DAKO | Full-stack developer & UI/UX",
@@ -30,7 +32,7 @@ const en = {
     taglineHighlight: "websites and applications",
     ctaPrimary: "View my work",
     cvLabel: "Download my CV",
-    cvHref: "/cv/kenneth-dako-en.pdf",
+    cvHref,
     ctaSecondary: "Get in touch",
     available: "Cotonou, Benin · Freelance",
     scroll: "Scroll",
@@ -191,6 +193,7 @@ const en = {
     },
   },
   contact: {
+    cvLink: { name: "CV", href: cvHref, handle: "PDF · EN" },
     eyebrow: "Contact",
     title: "Let's build something",
     titleAccent: "together",

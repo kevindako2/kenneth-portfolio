@@ -1,5 +1,7 @@
 import type { Dictionary } from "./en"
 
+const cvHref = "/cv/kenneth-dako-fr.pdf"
+
 const fr: Dictionary = {
   meta: {
     title: "Kenneth DAKO | Développeur full-stack & UI/UX",
@@ -32,7 +34,7 @@ const fr: Dictionary = {
     taglineHighlight: "sites et applications web",
     ctaPrimary: "Voir mes projets",
     cvLabel: "Télécharger mon CV",
-    cvHref: "/cv/kenneth-dako-fr.pdf",
+    cvHref,
     ctaSecondary: "Me contacter",
     available: "Cotonou, Bénin · Freelance",
     scroll: "Défiler",
@@ -191,6 +193,7 @@ const fr: Dictionary = {
     },
   },
   contact: {
+    cvLink: { name: "CV", href: cvHref, handle: "PDF · FR" },
     eyebrow: "Contact",
     title: "Construisons quelque chose",
     titleAccent: "ensemble",

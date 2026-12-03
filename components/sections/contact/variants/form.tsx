@@ -37,7 +37,7 @@ export function FormContact({ copy, available }: ContactProps) {
           </div>
           <div>
             <p className="mb-3 font-mono text-xs text-muted-foreground">{copy.socials}</p>
-            <SocialLinks />
+            <SocialLinks cvLink={copy.cvLink} />
           </div>
           <p className="font-mono text-xs text-muted-foreground">{copy.response}</p>
         </div>

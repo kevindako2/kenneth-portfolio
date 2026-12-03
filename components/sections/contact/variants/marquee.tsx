@@ -48,7 +48,7 @@ export function MarqueeContact({ copy, available }: ContactProps) {
         </div>
         <div>
           <p className="font-mono text-xs text-muted-foreground">{copy.socials}</p>
-          <SocialLinks variant="rows" className="mt-2" />
+          <SocialLinks cvLink={copy.cvLink} variant="rows" className="mt-2" />
         </div>
         <div className="flex flex-col items-start gap-4 md:items-end">
           <p className="flex items-center gap-2 text-sm">
