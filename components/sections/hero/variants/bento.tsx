@@ -7,7 +7,7 @@ import { Tilt, TiltContent } from "@animate-ui/react/primitives/effects/tilt"
 
 import { LiveDot } from "@/components/common/live-dot"
 import { site, stats } from "@/content/site"
-import portrait from "@/public/fachina.png"
+import portrait from "@/public/kenneth-dako.png"
 import { featuredStack as stack } from "@/content/stack"
 import { ease, staggerContainer } from "@/lib/motion"
 import { cn } from "@/lib/utils"
@@ -38,7 +38,7 @@ export function BentoHero({ copy }: HeroProps) {
           <h1 className="font-semibold">
             <span className="block text-lg font-normal text-muted-foreground">{copy.greeting}</span>
             <span className="mt-2 block text-[clamp(2.75rem,5vw+1rem,5rem)] leading-[0.95] tracking-[-0.04em]">
-              Anderson <span className="uppercase">Fachina</span><span className="text-brand">.</span>
+              Kenneth <span className="uppercase">DAKO</span><span className="text-brand">.</span>
             </span>
           </h1>
           <div className="mt-5 text-xl text-primary md:text-2xl">

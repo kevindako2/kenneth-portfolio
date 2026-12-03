@@ -33,7 +33,7 @@ const list = (items: readonly string[]): Token[] =>
 function buildCode(copy: HeroCopy): Token[][] {
   return [
     [[copy.terminal.comment, "comment"]],
-    [["const ", "keyword"], ["anderson", "name"], [" = {", "punct"]],
+    [["const ", "keyword"], ["kenneth", "name"], [" = {", "punct"]],
     [["  role", "prop"], [": ", "punct"], [`"${copy.roles[0]}"`, "string"], [",", "punct"]],
     [["  stack", "prop"], [": [", "punct"], ...list(stack.slice(0, 3)), ["],", "punct"]],
     [["  loves", "prop"], [": [", "punct"], ...list(copy.terminal.loves), ["],", "punct"]],
@@ -62,7 +62,7 @@ export function TerminalHero({ copy }: HeroProps) {
             <span className="block text-lg font-normal tracking-normal text-muted-foreground">
               {copy.greeting}
             </span>
-            Anderson <span className="uppercase">Fachina</span><span className="text-brand">.</span>
+            Kenneth <span className="uppercase">DAKO</span><span className="text-brand">.</span>
           </motion.h1>
           <motion.div variants={fadeUp} className="mt-5 font-mono text-lg text-primary">
             <RoleRotator roles={copy.roles} />
@@ -88,7 +88,7 @@ export function TerminalHero({ copy }: HeroProps) {
                 <span className="size-2.5 rounded-full bg-white/15" />
                 <span className="size-2.5 rounded-full bg-white/15" />
                 <span className="size-2.5 rounded-full bg-brand/70" />
-                <span className="ml-3 font-mono text-xs text-muted-foreground">anderson.ts</span>
+                <span className="ml-3 font-mono text-xs text-muted-foreground">kenneth.ts</span>
               </div>
 
               <pre className="grid overflow-x-auto px-4 py-5 font-mono text-[0.8rem] leading-6 md:text-sm">

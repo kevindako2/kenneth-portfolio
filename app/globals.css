@@ -3,7 +3,7 @@
 @import "shadcn/tailwind.css";
 
 /*
- * Fachina design system: tokens. Documented in DESIGN_SYSTEM.md.
+ * DAKO design system: tokens. Documented in DESIGN_SYSTEM.md.
  * Dark only. The `dark` class stays on <html> so shadcn's `dark:` variants apply.
  */
 

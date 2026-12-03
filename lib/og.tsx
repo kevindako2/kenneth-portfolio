@@ -10,7 +10,7 @@ export const og = {
   grid: "rgba(255, 255, 255, 0.06)",
 } as const
 
-/** `af.` monogram: the initials of the wordmark, with its cyan dot. */
+/** `kd.` monogram: the initials of the wordmark, with its cyan dot. */
 export function Monogram({ size, radius = 0 }: { size: number; radius?: number }) {
   return (
     <div
@@ -29,7 +29,7 @@ export function Monogram({ size, radius = 0 }: { size: number; radius?: number }
         paddingBottom: size * 0.08,
       }}
     >
-      af
+      kd
       <span style={{ color: og.brand }}>.</span>
     </div>
   )

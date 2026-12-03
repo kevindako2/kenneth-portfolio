@@ -48,7 +48,7 @@ export function OrbitHero({ copy }: HeroProps) {
           <span className="block text-lg font-normal tracking-normal text-muted-foreground">
             {copy.greeting}
           </span>
-          Anderson <span className="uppercase">Fachina</span><span className="text-brand">.</span>
+          Kenneth <span className="uppercase">DAKO</span><span className="text-brand">.</span>
         </motion.h1>
         <motion.div variants={fadeUp} className="mt-5 text-xl text-primary md:text-2xl">
           <RoleRotator roles={copy.roles} />

@@ -1,6 +1,6 @@
-# Anderson Fachina | Portfolio
+# Kenneth DAKO | Portfolio
 
-An animated single-page portfolio that tells my story as a fullstack tech lead, shows the
+An animated single-page portfolio that tells my story as a full-stack developer and UI/UX designer, shows the
 technologies I work with and presents the work I've shipped. The site itself is the demo:
 every section shows a different motion technique.
 
@@ -182,7 +182,7 @@ Built one piece at a time. Each step ends with a review before moving on.
 
 - [x] **0. Foundation:** shadcn/ui + Animate UI + Motion, design tokens, motion presets,
       dark theme, docs.
-- [x] **1. Header:** `anderson.fachina` rolling wordmark, bar that condenses into a
+- [x] **1. Header:** `kenneth.dako` rolling wordmark, bar that condenses into a
       glass pill on scroll, nav with a sliding hover highlight and a scroll-tracked
       active dot, magnetic "Let's talk" CTA, full-screen mobile menu with a circular
       wipe, scroll progress line.

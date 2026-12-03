@@ -3,7 +3,7 @@
   "configVersion": 1,
   "workspaces": {
     "": {
-      "name": "fachina-portfolio",
+      "name": "kenneth-portfolio",
       "dependencies": {
         "@animate-ui/react": "^2.4.6",
         "class-variance-authority": "^0.7.1",

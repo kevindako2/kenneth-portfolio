@@ -15,7 +15,7 @@ export async function generateMetadata(): Promise<Metadata> {
   return {
     // Absolute URLs for the social image; on Vercel, Next falls back to the production domain.
     metadataBase: process.env.SITE_URL ? new URL(process.env.SITE_URL) : undefined,
-    title: { default: dict.meta.title, template: `%s | Anderson Fachina` },
+    title: { default: dict.meta.title, template: `%s | Kenneth DAKO` },
     description: dict.meta.description,
     alternates: {
       canonical: `/${locale}`,
@@ -23,7 +23,7 @@ export async function generateMetadata(): Promise<Metadata> {
     },
     openGraph: {
       type: "website",
-      siteName: "Anderson Fachina",
+      siteName: "Kenneth DAKO",
       title: dict.meta.title,
       description: dict.meta.description,
       url: `/${locale}`,

@@ -27,7 +27,7 @@ export function KineticHero({ copy }: HeroProps) {
   return (
     <section className="relative flex min-h-svh flex-col justify-center gap-10 overflow-hidden pt-28 pb-24">
       <div aria-hidden className="pointer-events-none absolute inset-0 bg-brand-glow" />
-      <h1 className="sr-only">Anderson Fachina</h1>
+      <h1 className="sr-only">Kenneth DAKO</h1>
 
       <div className="relative mx-auto w-full max-w-6xl px-6 md:px-8">
         <motion.p
@@ -42,8 +42,8 @@ export function KineticHero({ copy }: HeroProps) {
       </div>
 
       <div aria-hidden className="relative flex flex-col gap-2 select-none">
-        <VelocityBand text="Anderson" baseVelocity={-2.5} from="-15%" />
-        <VelocityBand text="Fachina" baseVelocity={2.5} from="15%" outline />
+        <VelocityBand text="Kenneth" baseVelocity={-2.5} from="-15%" />
+        <VelocityBand text="DAKO" baseVelocity={2.5} from="15%" outline />
       </div>
 
       <motion.div

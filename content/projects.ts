@@ -1,10 +1,9 @@
 import type { StaticImageData } from "next/image"
 
 import type { Dictionary } from "@/i18n/dictionaries/en"
-import ananShot from "@/public/work/anan.png"
-import anatShot from "@/public/work/anat.png"
 import apiexShot from "@/public/work/apiex.png"
-import areShot from "@/public/work/are.png"
+import azanShot from "@/public/work/azan.png"
+import cppaShot from "@/public/work/cppa.png"
 import educHome from "@/public/work/educ/01_accueil.png"
 import educGrades from "@/public/work/educ/02_notes.png"
 import educHomework from "@/public/work/educ/03_devoirs.png"
@@ -13,7 +12,6 @@ import educSchedule from "@/public/work/educ/05_emploi_du_temps.png"
 import educNotifications from "@/public/work/educ/06_notifications.png"
 import portfolioShot from "@/public/work/portfolio.png"
 import pricsShot from "@/public/work/prics.png"
-import sgdsShot from "@/public/work/sgds.png"
 import volontariatShot from "@/public/work/volontariat.png"
 
 /** Slugs are the keys of `work.items` in the dictionaries, so copy and data can't drift apart. */
@@ -24,7 +22,7 @@ export type CoverKind = "dashboard" | "commerce" | "system" | "mobile" | "landin
 
 export type Project = {
   slug: ProjectSlug
-  year: number
+  year: number | "—"
   /** Tech names, matched against `content/stack.ts` for icons. */
   stack: string[]
   /** Address shown in the mockup's browser bar. */
@@ -41,6 +39,39 @@ export type Project = {
 }
 
 export const projects: Project[] = [
+  {
+    slug: "heraus",
+    year: "—",
+    stack: ["Next.js"],
+    domain: "heraus-group.vercel.app",
+    cover: "landing",
+    links: { live: "https://heraus-group.vercel.app/" },
+  },
+  {
+    slug: "cppa",
+    year: 2026,
+    stack: ["Next.js", "React", "TypeScript", "Tailwind CSS"],
+    domain: "b-cppa-work-2026.vercel.app",
+    cover: "landing",
+    images: [cppaShot],
+    links: { live: "https://b-cppa-work-2026.vercel.app/" },
+  },
+  {
+    slug: "azan",
+    year: "—",
+    stack: ["Next.js"],
+    domain: "azan.live",
+    cover: "commerce",
+    images: [azanShot],
+    links: { live: "https://azan.live/" },
+  },
+  {
+    slug: "dashboard",
+    year: "—",
+    stack: ["Next.js", "NextAuth", "Docker Compose"],
+    domain: "Dashboard",
+    cover: "dashboard",
+  },
   {
     slug: "prics",
     year: 2026,
@@ -79,26 +110,10 @@ export const projects: Project[] = [
     links: { live: "https://events.exportbenin.bj/" },
   },
   {
-    slug: "sites",
-    year: 2024,
-    stack: ["Symfony", "Laravel", "React", "TypeScript", "Node.js"],
-    domain: "loteriebenin.bj",
-    cover: "landing",
-    images: [sgdsShot, ananShot, anatShot, areShot],
-    links: { live: "https://www2.sgds.bj/" },
-  },
-  {
-    slug: "diplomes",
-    year: 2026,
-    stack: ["Symfony", "React", "Solidity", "Ethereum"],
-    domain: "diplomes.chain",
-    cover: "system",
-  },
-  {
     slug: "portfolio",
     year: 2026,
     stack: ["Next.js", "TypeScript", "Tailwind CSS", "Motion"],
-    domain: "anderson.fachina",
+    domain: "kenneth.dako",
     cover: "landing",
     images: [portfolioShot],
     links: { live: "/" },

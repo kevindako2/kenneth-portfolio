@@ -5,7 +5,7 @@ import { fontVariables } from "./fonts";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "404 | Anderson Fachina",
+  title: "404 | Kenneth DAKO",
 };
 
 // Rendered for unmatched URLs; it bypasses the [lang] layout, so it ships in both languages.
@@ -25,7 +25,7 @@ export default function GlobalNotFound() {
           href={`/${defaultLocale}`}
           className="relative font-mono text-sm text-muted-foreground underline-offset-4 transition-colors hover:text-primary hover:underline"
         >
-          anderson<span className="text-brand">.</span>fachina
+          kenneth<span className="text-brand">.</span>dako
         </a>
       </body>
     </html>

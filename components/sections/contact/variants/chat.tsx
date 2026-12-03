@@ -101,11 +101,11 @@ function Conversation({ copy, onRestart }: { copy: ContactCopy; onRestart: () =>
     <div ref={boxRef} className="flex h-[32rem] flex-col overflow-hidden rounded-3xl border border-border bg-surface/60 backdrop-blur">
       <div className="flex items-center gap-3 border-b border-border px-5 py-4">
         <span className="grid size-9 place-items-center rounded-full bg-primary font-mono text-xs font-semibold text-primary-foreground">
-          af
+          kd
         </span>
         <div>
           <p className="text-sm font-medium">
-            Anderson <span className="uppercase">Fachina</span>
+            Kenneth <span className="uppercase">DAKO</span>
           </p>
           <p className="font-mono text-[0.65rem] text-primary">{c.title}</p>
         </div>

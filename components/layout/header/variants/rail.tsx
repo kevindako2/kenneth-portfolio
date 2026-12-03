@@ -39,11 +39,11 @@ export function RailHeader({ lang, nav }: HeaderProps) {
       >
         <a
           href="#top"
-          aria-label={`anderson.fachina, ${nav.backToTop}`}
+          aria-label={`kenneth.dako, ${nav.backToTop}`}
           className="grid size-11 place-items-center rounded-full border border-border font-mono text-sm outline-none transition-colors hover:border-brand focus-visible:ring-3 focus-visible:ring-ring/50"
         >
           <span aria-hidden>
-            a<span className="text-brand">.</span>f
+            k<span className="text-brand">.</span>d
           </span>
         </a>
 

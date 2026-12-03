@@ -73,7 +73,7 @@ export default async function OpengraphImage({ params }: { params: Promise<{ lan
         <div style={{ display: "flex", flexDirection: "column" }}>
           <div style={{ display: "flex", fontSize: 40, color: og.brand }}>{dict.hero.roles[0]}</div>
           <div style={{ display: "flex", gap: 32, marginTop: 8, fontSize: 130, letterSpacing: "-0.04em", lineHeight: 1.1 }}>
-            <span>Anderson</span>
+            <span>Kenneth</span>
             <span
               style={{
                 backgroundImage: `linear-gradient(110deg, ${og.brand} 15%, ${og.brandLight} 90%)`,
@@ -81,7 +81,7 @@ export default async function OpengraphImage({ params }: { params: Promise<{ lan
                 color: "transparent",
               }}
             >
-              FACHINA
+              DAKO
             </span>
           </div>
           <div style={{ display: "flex", marginTop: 28, maxWidth: 920, fontSize: 32, lineHeight: 1.4, color: og.muted }}>

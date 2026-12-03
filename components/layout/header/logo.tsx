@@ -10,7 +10,7 @@ import { cn } from "@/lib/utils"
 
 const roll = { duration: 0.5, delay: 0.035, ease: ease.out }
 
-/** `anderson.fachina` wordmark. Rolls in on load and rolls again on hover. */
+/** `kenneth.dako` wordmark. Rolls in on load and rolls again on hover. */
 export function Logo({
   label,
   className,

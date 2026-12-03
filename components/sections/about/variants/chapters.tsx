@@ -12,7 +12,7 @@ import {
 
 import { LiveDot } from "@/components/common/live-dot"
 import { site } from "@/content/site"
-import portrait from "@/public/fachina.png"
+import portrait from "@/public/kenneth-dako.png"
 import { ease, inView } from "@/lib/motion"
 import { Emphasized, SectionHeading, type AboutProps } from "../shared"
 

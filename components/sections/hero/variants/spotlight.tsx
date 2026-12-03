@@ -65,8 +65,8 @@ export function SpotlightHero({ copy }: HeroProps) {
             {copy.greeting}
           </motion.span>
           <span className="mt-2 block text-display">
-            <SplittingText text="Anderson" type="chars" delay={250} {...charIn} />{" "}
-            <SplittingText className="uppercase" text="Fachina" type="chars" delay={600} {...charIn} />
+            <SplittingText text="Kenneth" type="chars" delay={250} {...charIn} />{" "}
+            <SplittingText className="uppercase" text="DAKO" type="chars" delay={600} {...charIn} />
             {/* <span className="text-brand"> .</span> */}
           </span>
         </h1>
